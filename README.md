@@ -1,17 +1,52 @@
 # Marketing Strategy Recommendations
 
-Consulting-style marketing strategy project delivering data-informed recommendations through a comprehensive final report and structured recommendations document, simulating real-world business advisory deliverables.
+Undergraduate capstone project spanning two joint courses — Business Research Methods and Business Writing. Applied structured research methodology to answer the question: *What can Suffolk University do to increase student retention rates?* Delivered as both an individual strategic recommendations paper and a comprehensive team final report.
+
+---
 
 ## Skills Demonstrated
-- Strategic marketing analysis and recommendation development
-- Business report writing and professional communication
-- Competitive and market analysis
-- Team-based analytical project delivery
-- Evidence-based strategic thinking
+
+- **Strategic Research & Analysis** — Framing a business problem, gathering evidence, and developing data-informed recommendations
+- **Market & Institutional Analysis** — Evaluating retention drivers, competitive positioning, and student experience factors
+- **Business Report Writing** — Producing professional consulting-style deliverables for an institutional audience
+- **Team Collaboration** — Contributing to and synthesizing a multi-member analytical project
+- **Evidence-Based Recommendations** — Structuring actionable strategy with supporting rationale
+
+---
+
+## Repository Contents
+
+| File | Description |
+|------|-------------|
+| `reports/retention_strategy_recommendations.docx` | Individual recommendations paper — strategic analysis and proposed retention initiatives |
+| `reports/team_final_report.docx` | Full team final report — comprehensive research findings and recommendations for Suffolk University |
+
+---
+
+## Repository Structure
+
+```text
+marketing-strategy-recommendations/
+├── README.md
+└── reports/
+    ├── retention_strategy_recommendations.docx
+    └── team_final_report.docx
+```
+
+---
 
 ## Tools & Technologies
-- Word, research and analytical frameworks
 
-## Contents
-- `Final Recommendations docx` — concise strategic recommendation document
-- `Team 1 Final Report docx` — full team marketing strategy report with supporting analysis
+`Microsoft Word` `Business Research Methods` `Strategic Analysis` `Business Writing` `Market Research`
+
+---
+
+## About This Repository
+
+This repository is part of a broader data and analytics portfolio. The work here reflects applied skills in research-driven strategic analysis directly relevant to roles in:
+
+- Business Analysis
+- Marketing Analytics
+- Market Research
+- Strategy & Consulting
+- Data Analysis
